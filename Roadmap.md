@@ -67,7 +67,6 @@ SDK 目前已经支持了浏览器（包括了Electron/CocosCreator/Egret/Laya�
 - 迁移到 TypeScript。
 - 将核心模块与功能模块拆分。在此基础上：
   - 支持多应用。
-  - 重构现有的多平台支持。
   - 提供 ES module 形式的模块。
 - 移除 Legacy 与非核心功能。
 
