@@ -52,7 +52,7 @@ SDK 目前已经支持了浏览器（包括了Electron/CocosCreator/Egret/Laya�
 代码的体积直接影响浏览器中的页面加载时间，v4.0.0 SDK 的 av-min.js 的体积相比 v1.0.0 增加了 50%。我们会分两个方向来解决上面的问题：
 
 - 提供 ES module 引入方式。 目前主流的工具对于基于 ES module 的 tree shaking 的支持已经成熟。这将允许开发者只打包用到的模块。
-- 移除 Legacy 与非核心功能。 包括但不限于内置的 Promise polyfill，Backbone 对象兼容，Object 的 validate 机制等。
+- 移除 legacy/非核心 功能。 包括但不限于内置的 Promise polyfill，Backbone 对象兼容，Object 的 validate 机制等。
 
 ## MileStones
 
@@ -68,7 +68,7 @@ SDK 目前已经支持了浏览器（包括了Electron/CocosCreator/Egret/Laya�
 - 将核心模块与功能模块拆分。在此基础上：
   - 支持多应用。
   - 提供 ES module 形式的模块。
-- 移除 Legacy 与非核心功能。
+- 移除 legacy/非核心 功能。
 
 因为涉及到整个代码结构的重构，v4.x 中的很多可访问的内部 API 以及未定义的行为可能会发生变化。我们会在 v5.0 发布之后继续维护 v4.x 一年（严重的 bug 修复与安全更新）。
 
